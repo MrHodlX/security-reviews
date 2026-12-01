@@ -79,6 +79,17 @@ As of November 2026:
   recorded five findings from it, each rated medium and fixed, in the
   project's [external findings](https://github.com/rbitcoin-org/rbitcoin/tree/master/docs/external_findings)
   (109 to 113), and credited the review in the changelog.
+- Three private advisories from 10 to 15 November 2026, published on
+  1 December 2026 with credit and fixed in v0.10.0:
+  - [GHSA-5487-9h9g-gq6c](https://github.com/rbitcoin-org/rbitcoin/security/advisories/GHSA-5487-9h9g-gq6c)
+    (medium): with the scripthash index on, an Esplora or Electrum client
+    could force full scripthash work that the `--max-sh-creates` limit did
+    not cover.
+  - [GHSA-rw87-69v7-x264](https://github.com/rbitcoin-org/rbitcoin/security/advisories/GHSA-rw87-69v7-x264)
+    (medium): an unauthenticated peer could make the node rebuild the tip
+    block once per item of a repeated `getdata`.
+  - [GHSA-683w-x9wv-rm24](https://github.com/rbitcoin-org/rbitcoin/security/advisories/GHSA-683w-x9wv-rm24)
+    (low): the send-budget report above.
 - A public review of [pull request #1501](https://github.com/rbitcoin-org/rbitcoin/pull/1501)
   on 13 November 2026, a change to how the store records spent outputs. Of
   four points, three were fixed within about an hour, among them a schema
