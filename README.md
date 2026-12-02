@@ -253,8 +253,9 @@ If a message claims to be from me and any of this doesn't match, don't act on it
 The reports I send to open-source Bitcoin projects, the patches and the public write-ups are free. If they helped you, you can send a donation. It is a gift: it buys no review, no priority and no say in any finding.
 
 - **Bitcoin, Silent Payments:** `sp1qqdppfuqj5d6xshhj2dzwunvz73gv583upf2yc0leyl0r6fw48r8x7qcgdwtdzmz25ysywz3sy3f6pgpmhpknj34p9tgpz5jptuzukgkdxyx2wn4v`
-  Each payment lands on its own address. Few wallets can pay this yet; if yours can't, use the on-chain address on [mrhodlx.github.io](https://mrhodlx.github.io/#support).
-- **Bitcoin, on-chain (with Payjoin):** see [mrhodlx.github.io](https://mrhodlx.github.io/#support). That address changes after it is used, so it is not copied here.
+  Each payment lands on its own address. Few wallets can pay this yet; if yours can't, use the address below.
+- **Bitcoin, on-chain:** `bc1qx7mz8r3sn005qczf2p40wzw09cqn3weylc3g58`
+  This address is public, so payments to it can be linked. It changes after it is used. The wallet link and QR code on [mrhodlx.github.io](https://mrhodlx.github.io/#support) carry a Payjoin request; a wallet without Payjoin pays this address normally.
 - **Lightning, via Primal:** `mrhodl@primal.net`
 - **Monero:** `83A4T6Q5RptNCgVjKGWVXxWcZbLkqfpbx8ryWmvMgGv1XktYDq5VbgqR8egNx13x1eP7dDo24i7B4A1DBRokBGmRT37oEJj`
 
