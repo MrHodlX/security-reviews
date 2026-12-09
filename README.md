@@ -41,6 +41,7 @@ Public credit from the projects themselves, newest first. Each line links to the
 - **rbitcoin**, November and December 2026: three [advisories](https://github.com/rbitcoin-org/rbitcoin/security/advisories) published with credit, and five findings recorded with credit in its [external findings](https://github.com/rbitcoin-org/rbitcoin/tree/master/docs/external_findings).
 - **P2Pool v2**, November 2026: four [advisories](https://github.com/p2poolv2/p2poolv2/security/advisories) published with credit.
 - **Second (Bark)**, November 2026: credited by name in the [changelog](https://github.com/ark-bitcoin/bark/commit/0730abbb77317007fc0744e268d5688e9e8c7805).
+- **ArkPool**, November 2026: PiHiker thanked me for the gateway review and its responsible disclosure in a [post on X](https://x.com/PiHiker/status/2123482341091729678).
 - **Haller**, November 2026: credited at the [Haller-1 launch](https://x.com/pizza_bitcoiner/status/2124554873848861029).
 - **ZEUS**, October and November 2026: credited in the [v13.2.4 release thread](https://x.com/ZeusLN/status/2115791922774348183) and the [v13.2.5 release notes](https://github.com/ZeusLN/zeus/releases/tag/v13.2.5).
 - **Faraday**, October 2026: credited in the [v0.1.8 release notes](https://github.com/bitcoinpasada/faraday/releases/tag/v0.1.8) and three published [advisories](https://github.com/bitcoinpasada/faraday/security/advisories).
