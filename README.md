@@ -32,6 +32,18 @@ As of November 2026:
   a claim is reported only after that tracing. Each report says how it was
   made, and every report goes out under my name.
 
+## Public credits
+
+Public credit from the projects themselves, newest first. Each line links to the project's own record.
+
+- **Stratum V2 reference implementation**, December 2026: plebhash credited me in [stratum#2543](https://github.com/stratum-mining/stratum/pull/2543#issuecomment-7535174202) for getting a reported panic prioritized.
+- **rbitcoin**, November and December 2026: three [advisories](https://github.com/rbitcoin-org/rbitcoin/security/advisories) published with credit, and five findings recorded with credit in its [external findings](https://github.com/rbitcoin-org/rbitcoin/tree/master/docs/external_findings).
+- **P2Pool v2**, November 2026: four [advisories](https://github.com/p2poolv2/p2poolv2/security/advisories) published with credit.
+- **Second (Bark)**, November 2026: credited by name in the [changelog](https://github.com/ark-bitcoin/bark/commit/0730abbb77317007fc0744e268d5688e9e8c7805).
+- **Haller**, November 2026: credited at the [Haller-1 launch](https://x.com/pizza_bitcoiner/status/2124554873848861029).
+- **ZEUS**, October and November 2026: credited in the [v13.2.4 release thread](https://x.com/ZeusLN/status/2115791922774348183) and the [v13.2.5 release notes](https://github.com/ZeusLN/zeus/releases/tag/v13.2.5).
+- **Faraday**, October 2026: credited in the [v0.1.8 release notes](https://github.com/bitcoinpasada/faraday/releases/tag/v0.1.8) and three published [advisories](https://github.com/bitcoinpasada/faraday/security/advisories).
+
 ## Public results
 
 **Faraday** (bitcoinpasada/faraday), October 2026
