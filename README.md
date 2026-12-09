@@ -36,6 +36,7 @@ As of November 2026:
 
 Public credit from the projects themselves, newest first. Each line links to the project's own record.
 
+- **ord**, December 2026: Casey Rodarmor credited me in a [post on X](https://x.com/rodarmor/status/2130525886567137682) for reporting the issue fixed in [ord#4583](https://github.com/ordinals/ord/pull/4583).
 - **Stratum V2 reference implementation**, December 2026: plebhash credited me in [stratum#2543](https://github.com/stratum-mining/stratum/pull/2543#issuecomment-7535174202) for getting a reported panic prioritized.
 - **rbitcoin**, November and December 2026: three [advisories](https://github.com/rbitcoin-org/rbitcoin/security/advisories) published with credit, and five findings recorded with credit in its [external findings](https://github.com/rbitcoin-org/rbitcoin/tree/master/docs/external_findings).
 - **P2Pool v2**, November 2026: four [advisories](https://github.com/p2poolv2/p2poolv2/security/advisories) published with credit.
