@@ -222,10 +222,9 @@ words, and its training pipeline), November 2026
   A second, low-severity note stays private.
 
 **lightning-kmp** (ACINQ/lightning-kmp, the Lightning engine behind Phoenix), December 2026
-- I reported issues privately. ACINQ shipped fixes in
-  [v1.14.0](https://github.com/ACINQ/lightning-kmp/releases/tag/v1.14.0),
-  whose release notes thank me among others. Seven commits are marked
-  "Reported-by: MrHodl" (one shared with another reporter):
+- A private report. ACINQ shipped seven fixes from it in
+  [v1.14.0](https://github.com/ACINQ/lightning-kmp/releases/tag/v1.14.0)
+  and thanked me in the release notes:
   [#902](https://github.com/ACINQ/lightning-kmp/pull/902) validate the
   funding fee of HTLCs added with fee credit,
   [#903](https://github.com/ACINQ/lightning-kmp/pull/903) document trust in
