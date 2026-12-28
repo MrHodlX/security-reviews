@@ -36,14 +36,20 @@ As of November 2026:
 
 Public credit from the projects themselves, newest first. Each line links to the project's own record.
 
+- **ZEUS**, October to December 2026: credited in the [v13.2.4 release thread](https://x.com/ZeusLN/status/2115791922774348183) and the [v13.2.5](https://github.com/ZeusLN/zeus/releases/tag/v13.2.5) and [v13.2.6](https://github.com/ZeusLN/zeus/releases/tag/v13.2.6) release notes.
+- **Phoenix**, December 2026: ACINQ thanked me in the [Android v2.9.0 release notes](https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0) and credited me in nine of its commits.
+- **Core Lightning**, December 2026: thanked by name for private security reports in the [v26.12](https://github.com/ElementsProject/lightning/releases/tag/v26.12) and [v26.06.11](https://github.com/ElementsProject/lightning/releases/tag/v26.06.11) release notes.
+- **Electrum**, December 2026: listed among the security reporters in the [4.9.0 release notes](https://github.com/spesmilo/electrum/blob/4.9.0/RELEASE-NOTES).
+- **BTCPay Server**, December 2026: thanked by name among the security reporters in the [v2.5.0 release notes](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.5.0).
+- **lightning-kmp**, December 2026: ACINQ thanked me in the [v1.14.0 release notes](https://github.com/ACINQ/lightning-kmp/releases/tag/v1.14.0) and credited me in seven of its commits.
 - **ord**, December 2026: Casey Rodarmor credited me in a [post on X](https://x.com/rodarmor/status/2130525886567137682) for reporting the issue fixed in [ord#4583](https://github.com/ordinals/ord/pull/4583).
 - **Stratum V2 reference implementation**, December 2026: plebhash credited me in [stratum#2542](https://github.com/stratum-mining/stratum/pull/2542#issuecomment-7534811594) for a private report that made a share-replay fix a priority, and in [stratum#2543](https://github.com/stratum-mining/stratum/pull/2543#issuecomment-7535174202) for getting a reported panic prioritized.
+- **MMGen Wallet**, December 2026: the [v17.1.0 release notes](https://github.com/mmgen/mmgen-wallet/releases/tag/v17.1.0) credit me and my AI agents for finding the security bugs fixed in that release and the one before it.
 - **rbitcoin**, November and December 2026: three [advisories](https://github.com/rbitcoin-org/rbitcoin/security/advisories) published with credit, and five findings recorded with credit in its [external findings](https://github.com/rbitcoin-org/rbitcoin/tree/master/docs/external_findings).
 - **P2Pool v2**, November 2026: four [advisories](https://github.com/p2poolv2/p2poolv2/security/advisories) published with credit.
 - **Second (Bark)**, November 2026: credited by name in the [changelog](https://github.com/ark-bitcoin/bark/commit/0730abbb77317007fc0744e268d5688e9e8c7805).
 - **ArkPool**, November 2026: PiHiker thanked me for the gateway review and its responsible disclosure in a [post on X](https://x.com/PiHiker/status/2123482341091729678).
 - **Haller**, November 2026: credited at the [Haller-1 launch](https://x.com/pizza_bitcoiner/status/2124554873848861029).
-- **ZEUS**, October and November 2026: credited in the [v13.2.4 release thread](https://x.com/ZeusLN/status/2115791922774348183) and the [v13.2.5 release notes](https://github.com/ZeusLN/zeus/releases/tag/v13.2.5).
 - **Faraday**, October 2026: credited in the [v0.1.8 release notes](https://github.com/bitcoinpasada/faraday/releases/tag/v0.1.8) and three published [advisories](https://github.com/bitcoinpasada/faraday/security/advisories).
 
 ## Public results
