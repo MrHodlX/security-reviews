@@ -36,6 +36,7 @@ As of November 2026:
 
 Public credit from the projects themselves, newest first. Each line links to the project's own record.
 
+- **Swift Bitcoin**, December 2026: one high-severity [advisory](https://github.com/swift-bitcoin/swift-bitcoin/security/advisories/GHSA-rp3f-p4vj-76xc) published with credit; its six main findings are fixed in [0.1.11](https://github.com/swift-bitcoin/swift-bitcoin/releases/tag/0.1.11).
 - **ZEUS**, October to December 2026: credited in the [v13.2.4 release thread](https://x.com/ZeusLN/status/2115791922774348183) and the [v13.2.5](https://github.com/ZeusLN/zeus/releases/tag/v13.2.5) and [v13.2.6](https://github.com/ZeusLN/zeus/releases/tag/v13.2.6) release notes.
 - **Phoenix**, December 2026: ACINQ thanked me in the [Android v2.9.0 release notes](https://github.com/ACINQ/phoenix/releases/tag/android-v2.9.0) and credited me in nine of its commits.
 - **Core Lightning**, December 2026: thanked by name for private security reports in the [v26.12](https://github.com/ElementsProject/lightning/releases/tag/v26.12) and [v26.06.11](https://github.com/ElementsProject/lightning/releases/tag/v26.06.11) release notes.
